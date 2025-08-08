@@ -1,0 +1,16 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0px;
+    margin-bottom: 20px;
+    /* background-color: #282c34;
+    color: white; */
+}
+
+
+.titleContainer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}

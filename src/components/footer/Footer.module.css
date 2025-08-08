@@ -1,0 +1,27 @@
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    height: 70px;
+    color: white;
+    margin-top: 20px;
+}
+
+.footerContent,
+.footerContent2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-top: 1px solid #dee2e6;
+}
+
+.footerContent2 {
+    margin-top: 20px;
+}
+
+.info {
+    font-size: 14px;
+    color: #6c757d;
+    text-align: center;
+}
